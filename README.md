@@ -47,7 +47,7 @@ Web and cloud penetration testing | Threat hunting | Reconnaissance | Cryptograp
 
 ### Programming Languages
 
-Python | Bash | Go | JavaScript (React) | C | x86/x64 Assembly
+Python | Bash | PHP | Go | JavaScript (React) | C | x86/x64 Assembly
 
 ### Cloud & Infrastructure
 
