@@ -43,11 +43,11 @@ I also really like Art Deco—probably more than a cybersecurity portfolio stric
 
 ### Offensive Security
 
-Web and cloud penetration testing | Threat hunting | Reconnaissance | Cryptography | SQL injection | XSS | SSTI | SSRF | Path traversal | Broken access control | JWT security testing
+Web and cloud penetration testing | Threat hunting | Reconnaissance | Cryptography | SQL injection | XSS | SSTI | CSRF| SSRF | Path traversal | Broken access control | JWT security testing
 
 ### Programming Languages
 
-Python | Bash | PHP | Go | JavaScript (React) | C | x86/x64 Assembly
+Python | Bash | PHP | Go | JavaScript (React) | C | x86/x64 Assembly | 68K Assembly
 
 ### Cloud & Infrastructure
 
