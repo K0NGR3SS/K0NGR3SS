@@ -62,6 +62,10 @@ SIEM | Log analysis and correlation | Threat detection | Incident triage | Netwo
 ## GitHub activity
 
 <div align="center">
+  <img src="https://komarev.com/ghpvc/?username=K0NGR3SS&label=Profile%20views&color=EF3E5C&style=for-the-badge" alt="Profile views" />
+</div>
+
+<div align="center">
   <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=K0NGR3SS&theme=github_dark" alt="GitHub stats" />
   <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=K0NGR3SS&theme=github_dark" alt="Top languages by repository" />
 </div>
