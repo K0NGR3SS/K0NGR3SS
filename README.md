@@ -4,7 +4,7 @@
 
 # K0NGR3SS
 
-**Cybersecurity Student · Security Researcher · Web Security CTF Player**
+**Cybersecurity Student · Web CTF Player · Bug Bounty**
 
 **Professional links**
 
@@ -24,18 +24,9 @@
 
 ## About me
 
-I'm a cybersecurity student and security researcher at SETU Carlow, and an active CTF player specializing in web security. I'm also a [Team Ireland member and candidate for ECSC 2026](https://ecsc2026.de/).
+I'm a cybersecurity student at SETU Carlow, getting into bug-bounties and I am an active CTF player specializing in web. Often doing CTFs with team [Ireland Without The RE](https://ctftime.org/team/179144/).
 
-I'm a new bug bounty enthusiast who identified a vulnerability through NASA's VDP and earned a place in the [NASA Hall of Fame](https://bugcrowd.com/h/K0NGR3SS).
-
-I also really like Art Deco—probably more than a cybersecurity portfolio strictly requires.
-
-## Achievements
-
-- **[NASA VDP — Hall of Fame](https://bugcrowd.com/h/K0NGR3SS) · July 2026** — identified a vulnerability through NASA's VDP, earned Hall of Fame recognition, and will soon receive a letter of recognition.
-- **[WorldSkills Ireland 2026 Cyber Security Qualifier](https://worldskillsireland.ie/) · June 2026** — successfully qualified and will compete at the national event in September 2026.
-- **[EU-CONEXUS ENABLES Hackathon](https://www.eu-conexus.eu/en/2026/06/22/the-agricultural-university-of-athens-successfully-hosted-the-eu-conexus-enables-hackathon-gamifying-agricultural-biotech-education/) · June 2026** — placed **2nd** as part of the team that developed Agribloom, contributing application features, database integration, and deployment security.
-- **[ZeroDays CTF 2026](https://zerodays.ie/) · March 2026** — Team Captain; finished **5th of 71 college teams** and **18th of 141 overall**, solving Web, Crypto, and Pwn challenges.
+Recently identified a vulnerabilities through NASA's VDP and earned a place in the [NASA Hall of Fame](https://bugcrowd.com/h/K0NGR3SS).
 
 ---
 
@@ -43,7 +34,7 @@ I also really like Art Deco—probably more than a cybersecurity portfolio stric
 
 ### Offensive Security
 
-Web and cloud penetration testing | Threat hunting | Reconnaissance | Cryptography | SQL injection | XSS | SSTI | CSRF| SSRF | Path traversal | Broken access control | JWT security testing
+Web Application Security (OWASP Top 10) | Cloud Security Testing | Threat Hunting & Analysis | Reconnaissance | API & Session Security | Cryptography
 
 ### Programming Languages
 
@@ -51,7 +42,7 @@ Python | Bash | PHP | Go | JavaScript (React) | C | x86/x64 Assembly | 68K Assem
 
 ### Cloud & Infrastructure
 
-AWS | GCP | Docker | GitHub Actions | Terraform and Infrastructure as Code | Database & Caching | CI/CD security | IAM and least privilege | Network segmentation | Secrets management
+AWS | GCP | Azure | Docker | GitHub Actions | Terraform and Infrastructure as Code | Database & Caching | CI/CD security | IAM and least privilege | Network configuration | Certificate Management | Secrets management
  
 ### Analysis & Monitoring
 
