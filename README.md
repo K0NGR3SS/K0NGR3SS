@@ -4,7 +4,7 @@
 
 # K0NGR3SS
 
-**Cybersecurity Student · Web CTF Player · Bug Bounty**
+**Cybersecurity Student · Bug Bounty Hunter · Web CTF Player**
 
 **Professional links**
 
@@ -24,9 +24,9 @@
 
 ## About me
 
-I'm a cybersecurity student at SETU Carlow, getting into bug-bounties and I am an active CTF player specializing in web. Often doing CTFs with team [Ireland Without The RE](https://ctftime.org/team/179144/).
+I'm a third-year CyberCrime & IT Security student at SETU Carlow and an active CTF player specializing in web challenges. I regularly compete with [Ireland Without The RE](https://ctftime.org/team/179144/).
 
-Recently identified a vulnerabilities through NASA's VDP and earned a place in the [NASA Hall of Fame](https://bugcrowd.com/h/K0NGR3SS).
+I do bug bounty research specializing in web applications, APIs, and software supply-chain security testing, with multiple successful disclosures.
 
 ---
 
@@ -34,7 +34,7 @@ Recently identified a vulnerabilities through NASA's VDP and earned a place in t
 
 ### Offensive Security
 
-Web Application Security (OWASP Top 10) | Cloud Security Testing | Threat Hunting & Analysis | Reconnaissance | API & Session Security | Cryptography
+Web Application Security (OWASP Top 10) | API & Session Security | Supply-Chain Security Testing | Cloud Security Testing | Threat Hunting & Analysis | Reconnaissance | Cryptography
 
 ### Programming Languages
 
@@ -42,11 +42,15 @@ Python | Bash | PHP | Go | JavaScript (React) | C | x86/x64 Assembly | 68K Assem
 
 ### Cloud & Infrastructure
 
-AWS | GCP | Azure | Docker | GitHub Actions | Terraform and Infrastructure as Code | Database & Caching | CI/CD security | IAM and least privilege | Network configuration | Certificate Management | Secrets management
+AWS | GCP | Azure | Docker | GitHub Actions | Terraform & Infrastructure as Code | CI/CD Security | Databases & Caching | IAM & Least Privilege | Secrets Management
+
+### Networking & Protocols
+
+TCP/IP | TCP Port & Service Enumeration | HTTP/S | TLS Inspection | Network Traffic Analysis | Network Segmentation | Cloud Networking & Routing
  
 ### Analysis & Monitoring
 
-SIEM | Log analysis and correlation | Threat detection | Incident triage | Network traffic analysis | Vulnerability assessment | System hardening | Technical reporting
+SIEM | Log Analysis & Correlation | Threat Detection | Incident Triage | Vulnerability Assessment | System Hardening | Technical Reporting
 
 ---
 
@@ -63,5 +67,4 @@ SIEM | Log analysis and correlation | Threat detection | Incident triage | Netwo
 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=K0NGR3SS&bg_color=050812&color=B5C0D3&line=EF3E5C&point=9AB7FF&area=true&area_color=EF3E5C&hide_border=true" alt="Contribution graph" />
-</div>
 </div>
